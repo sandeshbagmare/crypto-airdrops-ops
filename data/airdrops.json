@@ -19,12 +19,12 @@
   "prize": "",
   "risk": "medium risk",
   "kyc": "medium risk · KYC required",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "DOHM Finance",
   "slug": "dohm-finance",
-  "source": "airdroplet+99airdrops+airdropstop",
+  "source": "airdroplet+99airdrops",
   "source_url": "https://airdroplet.com/airdrop/dohm-finance",
   "description": "DOHM incentivized testnet",
   "notes": "Reserve currency on Bitcoin, in testnet. The airdrop needed a paid bond, now closed.",
@@ -41,12 +41,12 @@
   "prize": "",
   "risk": "high risk",
   "kyc": "high risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Gyndore",
   "slug": "gyndore",
-  "source": "airdroplet+airdropsio",
+  "source": "airdroplet",
   "source_url": "https://airdroplet.com/airdrop/gyndore",
   "description": "DropWave Season 1 and public testnet",
   "notes": "",
@@ -63,12 +63,12 @@
   "prize": "",
   "risk": "medium risk",
   "kyc": "medium risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Push Chain",
   "slug": "push-chain",
-  "source": "airdroplet+99airdrops+airdropsio",
+  "source": "airdroplet+99airdrops",
   "source_url": "https://airdroplet.com/airdrop/push-chain",
   "description": "Push Chain Season 3",
   "notes": "Cross-chain Layer 1 in testnet. Quests earn points toward a 10% $PC airdrop pool.",
@@ -85,7 +85,7 @@
   "prize": "",
   "risk": "medium risk",
   "kyc": "medium risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Hotstuff",
@@ -107,7 +107,7 @@
   "prize": "",
   "risk": "high risk",
   "kyc": "high risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Namada",
@@ -129,7 +129,7 @@
   "prize": "",
   "risk": "high risk",
   "kyc": "high risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Canopy Network",
@@ -151,7 +151,7 @@
   "prize": "",
   "risk": "medium risk",
   "kyc": "medium risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Polaris",
@@ -173,7 +173,7 @@
   "prize": "",
   "risk": "medium risk",
   "kyc": "medium risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "XyloNet",
@@ -195,12 +195,12 @@
   "prize": "",
   "risk": "medium risk",
   "kyc": "medium risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Wager Predict",
   "slug": "wager-predict",
-  "source": "airdroplet+airdropsio",
+  "source": "airdroplet",
   "source_url": "https://airdroplet.com/airdrop/wager-predict",
   "description": "Wager Predict testnet",
   "notes": "",
@@ -217,7 +217,7 @@
   "prize": "",
   "risk": "medium risk",
   "kyc": "medium risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Shelby",
@@ -239,7 +239,7 @@
   "prize": "",
   "risk": "medium risk",
   "kyc": "medium risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Swapfone",
@@ -261,16 +261,16 @@
   "prize": "",
   "risk": "high risk",
   "kyc": "high risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "UnitFlow Finance",
   "slug": "unitflow-finance",
-  "source": "airdroplet+airdropstop",
+  "source": "airdroplet",
   "source_url": "https://airdroplet.com/airdrop/unitflow-finance",
   "description": "Genesis Pass and ranking system",
   "notes": "",
-  "tags": "defi, trading, potential",
+  "tags": "",
   "score": "red",
   "status": "Wait",
   "next_move": "Wait for a confirmed reward route",
@@ -283,7 +283,7 @@
   "prize": "",
   "risk": "medium risk",
   "kyc": "medium risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "0xMiden",
@@ -305,16 +305,16 @@
   "prize": "",
   "risk": "medium risk",
   "kyc": "medium risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Orbinum Network",
   "slug": "orbinum-network",
-  "source": "airdroplet+airdropstop",
+  "source": "airdroplet",
   "source_url": "https://airdroplet.com/airdrop/orbinum-network",
   "description": "Season 1",
   "notes": "",
-  "tags": "testnet",
+  "tags": "",
   "score": "red",
   "status": "Wait",
   "next_move": "Research needs a fresh check",
@@ -327,16 +327,16 @@
   "prize": "",
   "risk": "medium risk",
   "kyc": "medium risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "SEKAI",
   "slug": "sekai",
-  "source": "airdroplet+airdropstop",
+  "source": "airdroplet",
   "source_url": "https://airdroplet.com/airdrop/sekai",
   "description": "SEKAI Public Testnet",
   "notes": "",
-  "tags": "staking, defi, testnet, potential",
+  "tags": "",
   "score": "red",
   "status": "Wait",
   "next_move": "Wait for a confirmed reward route",
@@ -349,40 +349,18 @@
   "prize": "",
   "risk": "medium risk",
   "kyc": "medium risk · KYC not confirmed",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
-  "name": "Clocked",
-  "slug": "clocked",
-  "source": "airdropvillage",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "",
-  "notes": "",
-  "tags": "",
+  "name": "Injective Treasure Hunt",
+  "slug": "injective-treasure-hunt",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/injective-treasure-hunt/",
+  "description": "Prize draw",
+  "notes": "Prize draw for $9,000 in stablecoins plus partner extras. Free entry until 4 January",
+  "tags": "Token live, Free, Injective",
   "score": "",
-  "status": "No fixed deadline",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "200,000",
-  "risk": "",
-  "kyc": "",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "Formation",
-  "slug": "formation",
-  "source": "airdropvillage+99airdrops",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "Solana lending points",
-  "notes": "Orca and Loopscale merger. Loopscale points convert this year; ORCA is the token.",
-  "tags": "Points live, Token live, DeFi",
-  "score": "",
-  "status": "No fixed deadline",
+  "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
   "checked": "",
@@ -393,192 +371,148 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
-  "name": "Remix",
-  "slug": "remix",
-  "source": "airdropvillage",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "",
-  "notes": "",
-  "tags": "",
+  "name": "Bybit Pieces of 8",
+  "slug": "bybit-pieces-of-8",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/bybit-pieces-of-8/",
+  "description": "Exchange campaign",
+  "notes": "Bybit anniversary tasks, up to 1M USDT until 6 Jan. No token. EEA users are excluded",
+  "tags": "Points live, No token, High risk",
   "score": "",
-  "status": "",
+  "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
   "checked": "",
   "cost": "",
   "time_to_start": "",
   "fees": "",
-  "end_date": "1 Dec 2026",
-  "prize": "169,500",
-  "risk": "",
-  "kyc": "",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "Mantle",
-  "slug": "mantle",
-  "source": "airdropvillage+airdropsio",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "",
-  "notes": "",
-  "tags": "",
-  "score": "190 degrees",
-  "status": "Ongoing",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "8 Dec 2026",
-  "prize": "4,000",
-  "risk": "",
-  "kyc": "Requires: X post, Email",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "Tribe",
-  "slug": "tribe",
-  "source": "airdropvillage",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "",
-  "notes": "",
-  "tags": "",
-  "score": "",
-  "status": "",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "31 Dec 2026",
+  "end_date": "",
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
-  "name": "HANDLE",
-  "slug": "handle",
-  "source": "airdropvillage",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "",
-  "notes": "",
-  "tags": "",
+  "name": "Looty",
+  "slug": "looty",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/looty/",
+  "description": "Gacha points",
+  "notes": "Free tasks earn points that become play keys at launch. Paid pulls are a gamble.",
+  "tags": "Points live, Token planned, High risk",
   "score": "",
-  "status": "",
+  "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
   "checked": "",
   "cost": "",
   "time_to_start": "",
   "fees": "",
-  "end_date": "31 Dec 2026",
+  "end_date": "",
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
-  "name": "ZXOXO",
-  "slug": "zxoxo",
-  "source": "airdropvillage",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "",
-  "notes": "",
-  "tags": "",
+  "name": "Vibe Vibers Battlegrounds",
+  "slug": "vibe-vibers-battlegrounds",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/vibe-vibers-battlegrounds/",
+  "description": "Play-to-earn game",
+  "notes": "Free browser battle royale. Season 2 sets aside 1.5% of a token that isn&#x27;t live yet.",
+  "tags": "Gaming, Free, Token planned",
   "score": "",
-  "status": "",
+  "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
   "checked": "",
   "cost": "",
   "time_to_start": "",
   "fees": "",
-  "end_date": "31 Dec 2026",
+  "end_date": "",
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
-  "name": "Octos",
-  "slug": "octos",
-  "source": "airdropvillage",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "",
-  "notes": "",
-  "tags": "",
+  "name": "VPERP",
+  "slug": "vperp",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/vperp/",
+  "description": "Perp DEX testnet",
+  "notes": "Free perps testnet. Active testers get priority for the mainnet whitelist, no token.",
+  "tags": "Testnet, Perps, No token",
   "score": "",
-  "status": "",
+  "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
   "checked": "",
   "cost": "",
   "time_to_start": "",
   "fees": "",
-  "end_date": "31 Dec 2026",
+  "end_date": "",
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
-  "name": "Feather Games",
-  "slug": "feather-games",
-  "source": "airdropvillage",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "",
-  "notes": "",
-  "tags": "",
+  "name": "IceRoot",
+  "slug": "iceroot",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/iceroot/",
+  "description": "Layer 1 testnet",
+  "notes": "Free testnet. Useful feedback earns provisional ROOT credits; nothing is guaranteed.",
+  "tags": "Testnet, Token planned, Free",
   "score": "",
-  "status": "",
+  "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
   "checked": "",
   "cost": "",
   "time_to_start": "",
   "fees": "",
-  "end_date": "31 Dec 2026",
+  "end_date": "",
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
-  "name": "FOOME",
-  "slug": "foome",
-  "source": "airdropvillage",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "",
-  "notes": "",
-  "tags": "",
+  "name": "Inaya Network",
+  "slug": "inaya-network",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/inaya-network/",
+  "description": "Storage testnet",
+  "notes": "BNB testnet: 0.01 INAYA per file upload, up to 0.3 per wallet. No token live yet.",
+  "tags": "Testnet, Token planned, High risk",
   "score": "",
-  "status": "",
+  "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
   "checked": "",
   "cost": "",
   "time_to_start": "",
   "fees": "",
-  "end_date": "31 Dec 2026",
+  "end_date": "",
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
-  "name": "Arch Prime",
-  "slug": "arch-prime",
-  "source": "airdropvillage+99airdrops",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "Bitcoin bank waitlist",
-  "notes": "Ranked waitlist for an on-chain Bitcoin account; referrals and deposits lift rank.",
-  "tags": "Waitlist, No token, High risk",
+  "name": "dFusion AI",
+  "slug": "dfusion-ai",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/dfusion-ai/",
+  "description": "AI testnet points",
+  "notes": "Free testnet points for building and verifying an AI persona. No token announced.",
+  "tags": "Testnet, Points live, Token planned",
   "score": "",
   "status": "Medium potential",
   "next_move": "",
@@ -587,87 +521,21 @@
   "cost": "",
   "time_to_start": "",
   "fees": "",
-  "end_date": "31 Dec 2026",
+  "end_date": "",
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
-  "name": "Trader Chamber",
-  "slug": "trader-chamber",
-  "source": "airdropvillage",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "",
-  "notes": "",
-  "tags": "",
+  "name": "PackRoll",
+  "slug": "packroll",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/packroll/",
+  "description": "Card pack waitlist",
+  "notes": "Free waitlist: a $50 Pokemon pack at launch, prize packs for the top 3 inviters.",
+  "tags": "Waitlist, No token, High risk",
   "score": "",
-  "status": "",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "31 Dec 2026",
-  "prize": "40,000",
-  "risk": "",
-  "kyc": "",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "Grokie Fun",
-  "slug": "grokie-fun",
-  "source": "airdropvillage",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "",
-  "notes": "",
-  "tags": "",
-  "score": "",
-  "status": "",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "31 Dec 2026",
-  "prize": "",
-  "risk": "",
-  "kyc": "",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "Lia Labs",
-  "slug": "lia-labs",
-  "source": "airdropvillage",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "",
-  "notes": "",
-  "tags": "",
-  "score": "",
-  "status": "",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "31 Dec 2026",
-  "prize": "",
-  "risk": "",
-  "kyc": "",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "Asentum",
-  "slug": "asentum",
-  "source": "airdropvillage+99airdrops+airdropstop+airdropsio",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "Post-quantum Layer 1",
-  "notes": "Layer 1 testnet where XP pays the airdrop. ASE already trades; no rate or date.",
-  "tags": "Testnet, Free, Token live",
-  "score": "139 degrees",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -675,44 +543,858 @@
   "cost": "",
   "time_to_start": "",
   "fees": "",
-  "end_date": "31 Dec 2026",
+  "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
-  "name": "42 Space",
-  "slug": "42-space",
-  "source": "airdropvillage",
-  "source_url": "https://www.airdropvillage.io/airdrops",
-  "description": "",
-  "notes": "",
-  "tags": "",
+  "name": "Vision Makers",
+  "slug": "vision-makers",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/vision-makers/",
+  "description": "AI trading app airdrop",
+  "notes": "Register free for the planned VMKS airdrop; ACN stakers get 15x. KYC to claim.",
+  "tags": "Airdrop confirmed, High risk, BNB Chain",
   "score": "",
-  "status": "",
+  "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
   "checked": "",
   "cost": "",
   "time_to_start": "",
   "fees": "",
-  "end_date": "31 Dec 2026",
+  "end_date": "",
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Forest Road Vault",
+  "slug": "forest-road-vault",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/forest-road-vault/",
+  "description": "Private credit vault points",
+  "notes": "Points for holding USDfr or staking sUSDfr, plus free X tasks. No token promised.",
+  "tags": "Points live, No token, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "FBYT",
+  "slug": "fbyt",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/fbyt/",
+  "description": "Solana vault points",
+  "notes": "Season 2 points until 31 Mar 2027 for vault trades on Solana. Needs $20 in vaults.",
+  "tags": "Points live, High risk, Solana",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Zano Quest",
+  "slug": "zano-quest",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/zano-quest/",
+  "description": "XP quests",
+  "notes": "XP for quizzes, on-chain tasks and content, redeemed for ZANO in monthly seasons.",
+  "tags": "High risk, Token live, Free quests",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "BitRobot",
+  "slug": "bitrobot",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/bitrobot/",
+  "description": "Robotics data points",
+  "notes": "Bolts points for robotics data work: sim arms, rovers, head-cam video. No token yet.",
+  "tags": "High risk, Points live, Solana",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "DATCORE",
+  "slug": "datcore",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/datcore/",
+  "description": "Social task airdrop",
+  "notes": "500,000 DAT each for the first 200 wallets that do X tasks. Entries close 22 Dec.",
+  "tags": "High risk, Token live, Base",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "GAEA",
+  "slug": "gaea",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/gaea/",
+  "description": "AI DePIN points",
+  "notes": "Airdrop set for 25 Dec. Score needs a paid ID card; app builds are sideloaded.",
+  "tags": "High risk, Token confirmed, Base",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Jumper",
+  "slug": "jumper",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/jumper/",
+  "description": "Cross-chain DeFi app",
+  "notes": "50M JUMP to 7,748 Loyalty Pass users at level 17+. Pill choice closes 18 Dec.",
+  "tags": "Airdrop confirmed, Token confirmed, DeFi",
+  "score": "",
+  "status": "Medium potential",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Zayro",
+  "slug": "zayro",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/zayro/",
+  "description": "Perp DEX testnet",
+  "notes": "GIWA testnet perps. Points buy roulette spins for real USDC to 21 Dec. No airdrop.",
+  "tags": "Testnet, Perps, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Clocked",
+  "slug": "clocked",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/clocked/",
+  "description": "Trading competition",
+  "notes": "Free paper-trading cup on stock spreads. $100,000 USDC final prize. No token.",
+  "tags": "Free, Invite only, Solana",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Mulle",
+  "slug": "mulle-protocol",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/mulle-protocol/",
+  "description": "RWA yield testnet",
+  "notes": "Tranched RWA vaults on GIWA. Early Access points for X tasks and a testnet deposit.",
+  "tags": "Testnet, Free quests, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "GAMA",
+  "slug": "gama",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/gama/",
+  "description": "Testnet prize draw",
+  "notes": "GIWA testnet launchpad. Heat from tasks fires tiles for prizes to 24 Dec. No token.",
+  "tags": "Testnet, Free quests, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "BULK",
+  "slug": "bulk",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/bulk/",
+  "description": "Perp DEX",
+  "notes": "Invite-only Solana perps. $100K BULKmas pool to 25 Dec; 30% airdrop reported.",
+  "tags": "Perps, Solana, Invite only",
+  "score": "",
+  "status": "Medium potential",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Fables",
+  "slug": "fables",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/fables/",
+  "description": "Stock token DEX",
+  "notes": "Stock token DEX on Robinhood Chain. FABLES claims closed; staked LPs earn FABLES.",
+  "tags": "DeFi, Token live, ve(3,3)",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Frontier Traders",
+  "slug": "frontier-traders",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/frontier-traders/",
+  "description": "Trading competition",
+  "notes": "Solana Foundation trading rewards. Season 1 over; USDC campaigns and VIP. No token.",
+  "tags": "Solana, No token, DeFi",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Unwind",
+  "slug": "unwind",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/unwind/",
+  "description": "Perps testnet points",
+  "notes": "Solana perps devnet. Free test USDC earns points; no token or airdrop promised.",
+  "tags": "Testnet, Points live, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Defined",
+  "slug": "defined",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/defined/",
+  "description": "Trading app rewards",
+  "notes": "Trading app: XP for volume unlocks badges sharing a 5% fee pool in USDC. No token.",
+  "tags": "DeFi, Points live, No token",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Global MPC",
+  "slug": "global-mpc",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/global-mpc/",
+  "description": "RWA quest app",
+  "notes": "Mining RWA project. Free Unity quests pay Crew for a dig game; no airdrop promised.",
+  "tags": "Free quests, Token planned, BNB Chain",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Koto Trade",
+  "slug": "koto-trade",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/koto-trade/",
+  "description": "Trading competition",
+  "notes": "Multi-venue perps app. Top 10 Monochrome traders split 10,000 USDT. No token.",
+  "tags": "Perps, No token, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Kenomic",
+  "slug": "kenomic",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/kenomic/",
+  "description": "AI token launcher testnet",
+  "notes": "AI token launcher on testnet that pays points for launches and trades; no token",
+  "tags": "Testnet, Points live, No token",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Otherside",
+  "slug": "otherside",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/otherside/",
+  "description": "Metaverse game XP",
+  "notes": "Yuga Labs&#x27; free ApeChain game: XP, badges and a resource game from 8 Dec; no token",
+  "tags": "Gaming, No token, ApeChain",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Writ",
+  "slug": "writ",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/writ/",
+  "description": "BTC options testnet",
+  "notes": "BTC options testnet on GIWA that pays Writ Points for quests and trades; no token",
+  "tags": "Testnet, Points live, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Ghostdrive",
+  "slug": "ghostdrive",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/ghostdrive/",
+  "description": "Storage testnet points",
+  "notes": "Encrypted storage testnet on Base Sepolia. Signed points for nodes, bugs and code.",
+  "tags": "Testnet, Points live, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Qyro Labs",
+  "slug": "qyro-labs",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/qyro-labs/",
+  "description": "Browser game XP",
+  "notes": "Season 01 snapshot taken 1 Dec. Allocation checker due soon; QYRO has no date.",
+  "tags": "Gaming, Token planned, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "OKX NVDA Trade to Earn",
+  "slug": "okx-nvda-trade-to-earn",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/okx-nvda-trade-to-earn/",
+  "description": "Trading competition",
+  "notes": "100,000 USDT trading contest, 2 to 8 Dec. No airdrop; check your account can join.",
+  "tags": "Perps, No airdrop, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Kaisar",
+  "slug": "kaisar",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/kaisar/",
+  "description": "Node rewards",
+  "notes": "Beta pays vKAI for running a node. Old users get 10% more vKAI until 24 Dec.",
+  "tags": "Points live, Token planned, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Delpho",
+  "slug": "delpho",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/delpho/",
+  "description": "Stablecoin points",
+  "notes": "Hyperliquid stablecoin protocol shares a weekly points pool. No token promised.",
+  "tags": "Points live, High risk, Hyperliquid",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Pancake",
+  "slug": "pancake",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/pancake/",
+  "description": "DEX app points",
+  "notes": "Ex-PancakeSwap&#x27;s new app pays Batter points on every swap. Value not revealed yet.",
+  "tags": "Points live, Mobile app, BNB Chain",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Vearl",
+  "slug": "vearl",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/vearl/",
+  "description": "GPU mining testnet",
+  "notes": "GPU-mined AI Layer 1 testnet. Miners share 0.7% of the planned VRL supply.",
+  "tags": "Testnet, Token planned, High risk",
+  "score": "",
+  "status": "Medium potential",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "FLOP",
+  "slug": "flop",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/flop/",
+  "description": "AI inference network",
+  "notes": "AI inference chain. Testnet live since 24 Nov, unscored; genesis airdrop planned.",
+  "tags": "Testnet, AI compute, No VCs",
+  "score": "",
+  "status": "Medium potential",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Remix",
+  "slug": "remix",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/remix/",
+  "description": "AI game platform rewards",
+  "notes": "Weekly USDC for game creators, Discord helpers and ambassadors on Remix. No token.",
+  "tags": "Gaming, Free quests, No token",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Buzzchain",
+  "slug": "buzzchain",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/buzzchain/",
+  "description": "X engagement testnet",
+  "notes": "Free Sepolia testnet ranking X posts. Claiming test BUZZ needs a paid ETH seat.",
+  "tags": "Testnet, No token, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Fermah",
+  "slug": "fermah",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/fermah/",
+  "description": "Prediction market points",
+  "notes": "ULTRAMINT prediction markets on Base pay Mint Points. No token; needs real bets.",
+  "tags": "Points live, Base, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Motes",
+  "slug": "motes",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/motes/",
+  "description": "AI agent NFT project",
+  "notes": "AI agent NFTs planned on Robinhood Chain. Top 500 X creators share 0.5% of MOTES.",
+  "tags": "Token planned, NFT airdrop, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "DECA",
+  "slug": "deca",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/deca/",
+  "description": "App rewards points",
+  "notes": "Free DECA Rewards: missions in DECA&#x27;s apps earn points, levels and badges. No token.",
+  "tags": "Points live, Free quests, No token",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "RocX",
+  "slug": "rocx",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/rocx/",
+  "description": "Testnet points",
+  "notes": "Base Sepolia testnet paying Active Energy points. Top 1,000 get an OG SBT. No token.",
+  "tags": "Testnet, Free, NFT airdrop",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Liquity",
+  "slug": "liquity",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/liquity/",
+  "description": "Stablecoin fork airdrops",
+  "notes": "Hold BOLD in Liquity V2 for fork token airdrops. No LQTY airdrop. Needs capital.",
+  "tags": "DeFi, Ethereum, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Nova Markets",
+  "slug": "nova-markets",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/nova-markets/",
+  "description": "Perp DEX points",
+  "notes": "Hyperliquid perps terminal. Points back new markets for USDC fee shares. No token.",
+  "tags": "Perps, Points live, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Yakkamon",
   "slug": "yakkamon",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/yakkamon/",
   "description": "Creature collector",
   "notes": "Ronin monster game: the top 5,000 get Monster NFTs on 2 Dec. Snapshot 27 Nov.",
-  "tags": "Updated, Gaming, Ronin, NFT airdrop",
-  "score": "0 degrees",
-  "status": "Medium potential | recently updated",
+  "tags": "Gaming, Ronin, NFT airdrop",
+  "score": "",
+  "status": "Medium potential",
   "next_move": "",
   "recorded": "",
   "checked": "",
@@ -722,18 +1404,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post, Email, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "MMIX",
   "slug": "mmix",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/mmix/",
   "description": "RWA Layer 1 points",
   "notes": "Free points hub and a whitelist for 3,000 free-mint NFTs to 26 Nov. No token yet.",
   "tags": "Points live, Free mint, Token planned",
-  "score": "22 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -744,18 +1426,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post, Email, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Florin",
   "slug": "florin",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/florin/",
   "description": "Testnet quest",
   "notes": "Free testnet quest with a $500 USDC raffle, $5 to 100 winners. No token or airdrop.",
   "tags": "Testnet, Free quests, No token",
-  "score": "20 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -766,8 +1448,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "GetOn",
@@ -789,7 +1471,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Globe",
@@ -811,7 +1493,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "DI",
@@ -833,7 +1515,29 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Formation",
+  "slug": "formation",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/formation/",
+  "description": "Solana lending points",
+  "notes": "Orca and Loopscale merger. Loopscale points convert this year; ORCA is the token.",
+  "tags": "Points live, Token live, DeFi",
+  "score": "",
+  "status": "Medium potential",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Daejin",
@@ -855,17 +1559,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Tzero",
   "slug": "tzero",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/tzero/",
   "description": "Launchpad testnet",
   "notes": "Testnet points on Base Sepolia for a promised 5% of T0. Anonymous team, no dates.",
   "tags": "Testnet, Free, Token planned",
-  "score": "116 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -876,8 +1580,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Decentralized Intelligence",
@@ -899,7 +1603,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Aura Protocol",
@@ -921,17 +1625,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "De1",
   "slug": "de1",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/de1/",
   "description": "AI trading data",
   "notes": "AI swap aggregator: real trades build a Signal Passport. No token or reward defined.",
   "tags": "High risk, No token, Waitlist",
-  "score": "212 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -942,18 +1646,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "c8ntinuum",
   "slug": "c8ntinuum",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/c8ntinuum/",
   "description": "Chain points (p8ints)",
   "notes": "Network Score p8ints for social tasks and holding CTM daily. Rewards not announced.",
   "tags": "Points live, Token live, High risk",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -964,8 +1668,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post, Email, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "FX100",
@@ -987,7 +1691,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Flint",
@@ -1009,17 +1713,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Antseed",
   "slug": "antseed",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/antseed/",
   "description": "AI app points",
   "notes": "Pay for AI on Antseed, earn points, claim ANTS each Thursday. ANTS can&#x27;t move yet.",
   "tags": "Points live, High risk, Base",
-  "score": "131 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -1030,18 +1734,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Panther Protocol",
   "slug": "panther-protocol",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/panther-protocol/",
   "description": "DeFi privacy points",
   "notes": "KYC privacy pool on Polygon and Base; deposits earn PRP points redeemable for ZKP.",
   "tags": "Points live, High risk, Polygon",
-  "score": "114 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -1052,8 +1756,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: KYC",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Kleos",
@@ -1075,7 +1779,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "IPX",
@@ -1097,12 +1801,34 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Arch Prime",
+  "slug": "arch-prime",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/arch-prime/",
+  "description": "Bitcoin bank waitlist",
+  "notes": "Ranked waitlist for an on-chain Bitcoin account; referrals and deposits lift rank.",
+  "tags": "Waitlist, No token, High risk",
+  "score": "",
+  "status": "Medium potential",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Ascend",
   "slug": "ascend",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/ascend/",
   "description": "Launchpad points",
   "notes": "Elysium launchpad planning a free 500-NFT mint and KNTQ-paid points; not live yet.",
@@ -1119,7 +1845,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "DogeOS",
@@ -1128,9 +1854,9 @@
   "source_url": "https://99airdrops.com/airdrops/dogeos/",
   "description": "Dogecoin app layer",
   "notes": "Dogecoin app layer on testnet. Grand Heist quests pay cosmetics and Wheel spins; no token.",
-  "tags": "Updated, Testnet, Free quests, No token",
+  "tags": "Testnet, Free quests, No token",
   "score": "",
-  "status": "Medium potential | recently updated",
+  "status": "Medium potential",
   "next_move": "",
   "recorded": "",
   "checked": "",
@@ -1141,7 +1867,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Spicenet",
@@ -1163,17 +1889,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Montra",
   "slug": "montra",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/montra/",
   "description": "Token launchpad",
   "notes": "Elysium token launchpad. 25% of MONTRA airdropped in five parts; Top 10 round open.",
   "tags": "Airdrop confirmed, Token live, High risk",
-  "score": "284 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -1184,8 +1910,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Saturn",
@@ -1207,7 +1933,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "42",
@@ -1229,17 +1955,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "HertzFlow",
   "slug": "hertzflow",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/hertzflow/",
   "description": "Perp DEX points",
   "notes": "BNB Chain perps with up to 200x leverage. Merits Season 3 runs to 14 Dec; no token.",
   "tags": "Perps, Points live, High risk",
-  "score": "0 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -1250,8 +1976,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "OnePump",
@@ -1273,7 +1999,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Pursuit",
@@ -1295,12 +2021,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "OnRe",
   "slug": "onre-finance",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/onre-finance/",
   "description": "Reinsurance yield points",
   "notes": "Hold or deploy ONyc on Solana for OnRe Points. No airdrop or reward token promised.",
@@ -1317,18 +2043,18 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "TermiX",
   "slug": "termix",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/termix/",
   "description": "AI agent marketplace",
   "notes": "Marketplace where AI agents hire agents. Points for tasks and jobs; token planned.",
-  "tags": "Updated, Points live, BNB Chain, High risk",
-  "score": "2 degrees",
-  "status": "Medium potential | recently updated",
+  "tags": "Points live, BNB Chain, High risk",
+  "score": "",
+  "status": "Medium potential",
   "next_move": "",
   "recorded": "",
   "checked": "",
@@ -1338,13 +2064,13 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Zoi Network",
   "slug": "zoi-network",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/zoi-network/",
   "description": "Mobile app points",
   "notes": "Phone app: tap Sync every 4 hours for ZOI points, planned to move 1:1 at a TGE.",
@@ -1361,7 +2087,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Rome Protocol",
@@ -1383,7 +2109,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Inverted Lambda",
@@ -1405,17 +2131,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Beep",
   "slug": "beep",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/beep/",
   "description": "AI trading agent points",
   "notes": "AI agents trade perps and Polymarket for Beeper Points on Sui. No token or TGE date.",
   "tags": "Points live, Sui, High risk",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -1426,8 +2152,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post, Email, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Backtrade",
@@ -1449,7 +2175,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Coinzilla",
@@ -1471,17 +2197,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "StableStock",
   "slug": "stablestock",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/stablestock/",
   "description": "Stock trading points",
   "notes": "Points for trading or holding stocks bought with USDT or USDC. No token announced.",
   "tags": "Points live, No token, High risk",
-  "score": "107 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -1492,18 +2218,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Vana",
   "slug": "vana",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/vana/",
   "description": "Data network XP",
   "notes": "XP for Discord tasks, events and apps, spent on rewards. No new airdrop announced.",
   "tags": "Free quests, Points live, Token live",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -1514,18 +2240,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Squeekchain",
   "slug": "squeekchain",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/squeekchain/",
   "description": "NFT whitelist race",
   "notes": "Farm Aura badges for a whitelist place on a paid Squeek NFT mint. No token is live.",
   "tags": "NFT, Waitlist, High risk",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -1536,8 +2262,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Cancore",
@@ -1559,17 +2285,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "4D Labs",
   "slug": "4d-labs",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/4d-labs/",
   "description": "Physical AI data points",
   "notes": "Season 1 pays Score for check-ins and social tasks. $4D isn&#x27;t live. No airdrop set.",
   "tags": "Points live, Token planned, BNB Chain",
-  "score": "105 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -1580,18 +2306,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Rarelist",
   "slug": "rarelist",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/rarelist/",
   "description": "Creator points",
   "notes": "X creators earn RARS points that Rarelist says will convert into its $RARE token.",
   "tags": "Token planned, Free quests, Points live",
-  "score": "86 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -1602,18 +2328,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "ZeruAI",
   "slug": "zeruai",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/zeruai/",
   "description": "Wallet score points",
   "notes": "Zaps app gives points and runs sponsor trading contests. No airdrop confirmed.",
   "tags": "Token planned, Points live, High risk",
-  "score": "51 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -1624,18 +2350,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Voltrade",
   "slug": "voltrade",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/voltrade/",
   "description": "Trading competitions",
   "notes": "Trading competitions paying sponsor prizes plus VXP points. No token or airdrop.",
   "tags": "Perps, No token, High risk",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -1646,13 +2372,13 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Decibel",
   "slug": "decibel",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/decibel/",
   "description": "Perp DEX",
   "notes": "Aptos perps exchange. Amps Season 1 is live and a DCBL token is planned, no date.",
@@ -1669,7 +2395,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Melee",
@@ -1691,7 +2417,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "human.tech",
@@ -1713,17 +2439,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Vangrid",
   "slug": "vangrid",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/vangrid/",
   "description": "Spatial data bounties",
   "notes": "Phone captures earn USDC bounties. Points don&#x27;t convert to $VAN. No airdrop set.",
   "tags": "Invite only, Token planned, High risk",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -1734,8 +2460,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post, Discord, Phone",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "MemeBitcoin",
@@ -1757,7 +2483,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Loaf Markets",
@@ -1779,7 +2505,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Bybit WSOT 2026",
@@ -1801,7 +2527,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Tydro",
@@ -1823,17 +2549,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Ryfinite",
   "slug": "ryfinite",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/ryfinite/",
   "description": "Quest points",
   "notes": "Quests earn Gems, Gems go into a pool for future RFN. Anonymous team, no audit yet.",
   "tags": "Free quests, Token planned, High risk",
-  "score": "128 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -1844,13 +2570,13 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "MetaMask",
   "slug": "metamask",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/metamask/",
   "description": "Wallet rewards campaigns",
   "notes": "Rewards campaigns in the mobile app. No token. Perps contest runs to 12 Nov.",
@@ -1867,17 +2593,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Polymarket",
   "slug": "polymarket",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/polymarket/",
   "description": "Prediction market",
   "notes": "Prediction market on Polygon. Its CMO promised a POLY airdrop, with no date yet.",
   "tags": "Prediction, Polygon, No date yet",
-  "score": "205 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -1888,13 +2614,13 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post, Email, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Grass",
   "slug": "grass",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/grass/",
   "description": "DePIN data network",
   "notes": "Share spare bandwidth for points. Stage 2 paid USDC, claimable to 22 Jan 2027.",
@@ -1911,7 +2637,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Jupiter",
@@ -1933,17 +2659,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "SOEI",
   "slug": "soei",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/soei/",
   "description": "Creator campaign points",
   "notes": "Points for original X posts about SOEI, toward a planned $SOEI airdrop. No date.",
   "tags": "Points live, Free quests, Token planned",
-  "score": "190 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -1954,18 +2680,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post, Phone",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "DuelBet",
   "slug": "duelbet",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/duelbet/",
   "description": "Crypto casino points",
   "notes": "Crypto casino that pays DuelPoints on real-money bets for a planned $DUEL airdrop.",
   "tags": "High risk, Points live, Token planned",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -1976,8 +2702,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Forte",
@@ -1999,17 +2725,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Raflux",
   "slug": "raflux",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/raflux/",
   "description": "Card gacha points",
   "notes": "Paid card-pack gacha on Solana. Points from quests and pulls; weekly voucher prizes.",
   "tags": "Points live, Free quests, High risk",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -2020,8 +2746,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Sandwatch",
@@ -2043,12 +2769,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "ChimpX",
   "slug": "chimpx",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/chimpx/",
   "description": "AI trading app",
   "notes": "Ex-Chimp Exchange. $CHIMP airdrop checker live; claims unlock 1 month after launch.",
@@ -2065,12 +2791,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "RAFA Finance",
   "slug": "rafa-finance",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/rafa-finance/",
   "description": "Crypto-call prediction testnet",
   "notes": "Scores crypto calls; free Arena testnet on Base. Token sale planned, no airdrop.",
@@ -2087,7 +2813,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "xStocks",
@@ -2109,12 +2835,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Ritual",
   "slug": "ritual",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/ritual/",
   "description": "AI Layer 1",
   "notes": "AI agent Layer 1. 50M RITUAL airdrop claim open, for pre-approved wallets only.",
@@ -2131,12 +2857,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Xyper",
   "slug": "xyper",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/xyper/",
   "description": "Creator rewards points",
   "notes": "Points for X quests and paid posts on Unit Zero. XYPER promised, no date or rate.",
@@ -2152,18 +2878,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "MINT",
   "slug": "mint-io",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/mint-io/",
   "description": "Crypto casino",
   "notes": "Crypto casino. $MNTD is live and the Season 1 airdrop claim is open.",
   "tags": "Casino, Token live, Claim open",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -2174,18 +2900,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Metric",
   "slug": "metric",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/metric/",
   "description": "Active-pool DEX",
   "notes": "DEX for tokenized stocks. Referrals live; no points rules or token yet.",
   "tags": "DeFi, No token, High risk",
-  "score": "306 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -2196,18 +2922,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Optimum",
   "slug": "optimum",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/optimum/",
   "description": "Ethereum data network",
   "notes": "Speeds up Ethereum blocks. Free TurboCards NFT mint with codes; no token yet.",
   "tags": "NFT, No token, Free",
-  "score": "2 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -2218,18 +2944,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "SmartX",
   "slug": "smartx",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/smartx/",
   "description": "Social trading waitlist",
   "notes": "Coming social trading app. Free waitlist race for invites; round 2 prizes unknown.",
   "tags": "Waitlist, Free, No token",
-  "score": "182 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -2240,8 +2966,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post, Email",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Reflect",
@@ -2263,104 +2989,16 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Monolith",
   "slug": "monolith",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/monolith/",
   "description": "Stablecoin factory airdrop",
   "notes": "100,000 SWAN for listed addresses that hold 1,000 sSwanUSD for 7 days.",
   "tags": "Airdrop confirmed, DeFi, High risk",
-  "score": "0 degrees",
-  "status": "Early / speculative",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "",
-  "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "Axis Robotics",
-  "slug": "axis-robotics",
-  "source": "99airdrops+airdropstop+airdropsio",
-  "source_url": "https://99airdrops.com/airdrops/axis-robotics/",
-  "description": "Robotics data network",
-  "notes": "Train robot arms in your browser for Season 2 points. $AXIS is live; S1 claim open.",
-  "tags": "Physical AI, Token live, Claim open",
-  "score": "202 degrees",
-  "status": "Medium potential",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "",
-  "risk": "",
-  "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "Kalos",
-  "slug": "kalos",
-  "source": "99airdrops+airdropstop+airdropsio",
-  "source_url": "https://99airdrops.com/airdrops/kalos/",
-  "description": "NFT marketplace testnet",
-  "notes": "NFT marketplace on the Elysium testnet sharing 500,000 points a day. No token.",
-  "tags": "Testnet, Points live, Free",
-  "score": "257 degrees",
-  "status": "Early / speculative",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "",
-  "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "Nullmask",
-  "slug": "nullmask",
-  "source": "99airdrops+airdropstop+airdropsio",
-  "source_url": "https://99airdrops.com/airdrops/nullmask/",
-  "description": "Privacy pool points",
-  "notes": "ZK privacy pool paying Season One points for withdrawals, to be paid in MASK.",
-  "tags": "High risk, Points live, Token live",
-  "score": "300 degrees",
-  "status": "Medium potential",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "",
-  "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "Frontier Traders",
-  "slug": "frontier-traders",
-  "source": "99airdrops",
-  "source_url": "https://99airdrops.com/airdrops/frontier-traders/",
-  "description": "Trading competition",
-  "notes": "Solana Foundation perps contest on Phoenix and Solflare. USDC prizes, no token.",
-  "tags": "Perps, Solana, No token",
   "score": "",
   "status": "Early / speculative",
   "next_move": "",
@@ -2373,7 +3011,73 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Axis Robotics",
+  "slug": "axis-robotics",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/axis-robotics/",
+  "description": "Robotics data network",
+  "notes": "Train robot arms in your browser for Season 2 points. $AXIS is live; S1 claim open.",
+  "tags": "Physical AI, Token live, Claim open",
+  "score": "",
+  "status": "Medium potential",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Kalos",
+  "slug": "kalos",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/kalos/",
+  "description": "NFT marketplace testnet",
+  "notes": "NFT marketplace on the Elysium testnet sharing 500,000 points a day. No token.",
+  "tags": "Testnet, Points live, Free",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Nullmask",
+  "slug": "nullmask",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/nullmask/",
+  "description": "Privacy pool points",
+  "notes": "ZK privacy pool paying Season One points for withdrawals, to be paid in MASK.",
+  "tags": "High risk, Points live, Token live",
+  "score": "",
+  "status": "Medium potential",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Derivio",
@@ -2395,12 +3099,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Apyx",
   "slug": "apyx",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/apyx/",
   "description": "Yield stablecoin points",
   "notes": "Dividend-backed synthetic dollar. Pips points share 14% of APYX; token date delayed.",
@@ -2417,12 +3121,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Sumex",
   "slug": "sumex",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/sumex/",
   "description": "CeFi and DeFi super app",
   "notes": "Portfolio and trading app. Tasks earn Sigma Points, said to convert at a 2027 TGE.",
@@ -2439,7 +3143,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "fomo",
@@ -2461,84 +3165,18 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "VOICE",
   "slug": "voice",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/voice/",
   "description": "Opinion polling app",
   "notes": "Solana polling app with a $VOICE TGE set for Q4 2026. Snapshot date coming soon.",
   "tags": "Social, Solana, Token confirmed",
-  "score": "0 degrees",
-  "status": "Early / speculative",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "",
-  "risk": "",
-  "kyc": "Requires: X post, Email",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "NOWA",
-  "slug": "nowa-finance",
-  "source": "99airdrops+airdropsio",
-  "source_url": "https://99airdrops.com/airdrops/nowa-finance/",
-  "description": "BNPL trading devnet",
-  "notes": "Devnet farming with demo funds. NOWA promises tokens 1:1; its terms promise nothing.",
-  "tags": "Testnet, Token planned, High risk",
-  "score": "0 degrees",
-  "status": "Early / speculative",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "",
-  "risk": "",
-  "kyc": "Requires: Telegram, X post",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "AllScale",
-  "slug": "allscale",
-  "source": "99airdrops+airdropsio",
-  "source_url": "https://99airdrops.com/airdrops/allscale/",
-  "description": "Stablecoin payments points",
-  "notes": "Stablecoin payments app paying AS Points for tasks and payments. No token yet.",
-  "tags": "Points live, No token, Mobile app",
-  "score": "0 degrees",
-  "status": "Early / speculative",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "",
-  "risk": "",
-  "kyc": "Requires: Email, Phone",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "BULK",
-  "slug": "bulk",
-  "source": "99airdrops",
-  "source_url": "https://99airdrops.com/airdrops/bulk/",
-  "description": "Perp DEX",
-  "notes": "Solana perps, invite-only via referral links. Earns AURA; 30% airdrop reported.",
-  "tags": "Perps, Solana, Invite only",
   "score": "",
-  "status": "Medium potential",
+  "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
   "checked": "",
@@ -2549,12 +3187,56 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "NOWA",
+  "slug": "nowa-finance",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/nowa-finance/",
+  "description": "BNPL trading devnet",
+  "notes": "Devnet farming with demo funds. NOWA promises tokens 1:1; its terms promise nothing.",
+  "tags": "Testnet, Token planned, High risk",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "AllScale",
+  "slug": "allscale",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/allscale/",
+  "description": "Stablecoin payments points",
+  "notes": "Stablecoin payments app paying AS Points for tasks and payments. No token yet.",
+  "tags": "Points live, No token, Mobile app",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "ALPHEA",
   "slug": "alphea",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/alphea/",
   "description": "AI app points",
   "notes": "Android app paying points for screen time. Points become APT; ALP has no date.",
@@ -2571,7 +3253,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Ekiden",
@@ -2593,7 +3275,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Vault Street",
@@ -2615,7 +3297,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "XO Market",
@@ -2637,39 +3319,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "Fables",
-  "slug": "fables",
-  "source": "99airdrops+airdropstop+airdropsio",
-  "source_url": "https://99airdrops.com/airdrops/fables/",
-  "description": "Stock token DEX",
-  "notes": "Stock token DEX on Robinhood Chain. FABLES is live; claims close 20 November.",
-  "tags": "DeFi, Token live, Claim open",
-  "score": "0 degrees",
-  "status": "Medium potential",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "",
-  "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Valdora",
   "slug": "valdora",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/valdora/",
   "description": "Vaults and liquid staking",
   "notes": "USDC credit vaults and ZIG staking on ZIGChain. Points for deposits; no token.",
   "tags": "DeFi, Points live, High risk",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -2680,18 +3340,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Worldie",
   "slug": "worldie",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/worldie/",
   "description": "Social launchpad",
   "notes": "3D social launchpad on Robinhood Chain. Token is live; website offline on 18 Oct.",
   "tags": "Token live, Social, Points",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -2702,8 +3362,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post, Email, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Familiars",
@@ -2725,17 +3385,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "River",
   "slug": "river",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/river/",
   "description": "Cross-chain stablecoin",
   "notes": "Stablecoin app on 11 chains. Season 7 points open; S6 claim closes 31 Dec.",
   "tags": "DeFi, Token live, Claim open",
-  "score": "157 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -2746,18 +3406,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Ammora",
   "slug": "ammora",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/ammora/",
   "description": "Liquidity protocol testnet",
   "notes": "Testnet waitlist on GIWA with daily point missions. No token; reward undefined.",
   "tags": "Testnet, Free quests, Waitlist",
-  "score": "265 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -2768,18 +3428,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Blackboard",
   "slug": "blackboard",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/blackboard/",
   "description": "Trading terminal",
   "notes": "Trading terminal for Aster, Hyperliquid and Polymarket. Points live; no token.",
   "tags": "Perps, Points live, Hyperliquid",
-  "score": "0 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -2790,8 +3450,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Surf AI",
@@ -2813,17 +3473,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "NeoSoul",
   "slug": "neosoul",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/neosoul/",
   "description": "AI agent apps",
   "notes": "AI agent apps on BNB Chain. DNA launched 16 Oct; airdrop check closes 22 Oct.",
   "tags": "AI agents, Token live, Claim open",
-  "score": "0 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -2834,18 +3494,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Bullshot",
   "slug": "bullshot",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/bullshot/",
   "description": "Memecoin launchpad",
   "notes": "Memecoin launchpad on BNB Chain with points. No airdrop promised; $BULL not live.",
   "tags": "Points live, No airdrop, High risk",
-  "score": "2 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -2856,8 +3516,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Fhenix",
@@ -2879,7 +3539,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Embervale",
@@ -2901,7 +3561,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Minehood",
@@ -2923,7 +3583,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Renaiss Protocol",
@@ -2945,7 +3605,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Minds Games",
@@ -2967,17 +3627,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Wick",
   "slug": "wick",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/wick/",
   "description": "Stock token DEX",
   "notes": "Pre-launch trading project on Lighter EVM. Its wallet waitlist closed on 13 Oct.",
   "tags": "Waitlist, Free, Token planned",
-  "score": "0 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -2988,8 +3648,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post, Email, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Psy Protocol (QED)",
@@ -3011,17 +3671,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "TxFlow",
   "slug": "txflow",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/txflow/",
   "description": "Perp DEX",
   "notes": "Perp DEX on its own chain. Season 1 points paid weekly; access code needed.",
   "tags": "Perps, Points live, Invite only",
-  "score": "202 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -3032,13 +3692,13 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "OptimAI Network",
   "slug": "optimai",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/optimai/",
   "description": "DePIN AI network",
   "notes": "DePIN nodes for AI data. The Island quiz pays points; the OPI token has no date.",
@@ -3055,7 +3715,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Noah AI",
@@ -3077,7 +3737,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Proto",
@@ -3099,17 +3759,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Catalyst",
   "slug": "catalyst",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/catalyst/",
   "description": "AI trading agents",
   "notes": "AI trading agents backed by Sequoia. Waitlist only; no token or points announced.",
   "tags": "AI agents, Waitlist, No token",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -3120,18 +3780,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Email, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Papertrade",
   "slug": "papertrade",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/papertrade/",
   "description": "Perp DEX",
   "notes": "1000x perps on HyperEVM. PAPER is minted only when you lose; no airdrop.",
   "tags": "Perps, Hyperliquid, High risk",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -3142,18 +3802,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "TBook",
   "slug": "tbook",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/tbook/",
   "description": "RWA liquidity layer",
   "notes": "Reputation badges and RWA vaults on Sui. 7.5% BOOK airdrop confirmed, no date.",
   "tags": "RWA, Airdrop confirmed, Sui",
-  "score": "0 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -3164,18 +3824,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Amadeus Protocol",
   "slug": "amadeus-protocol",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/amadeus-protocol/",
   "description": "AI agent Layer 1",
   "notes": "Layer 1 for AI agents. AMA Hub quests pay Prime Points until 31 October.",
   "tags": "AI agents, Layer 1, Quests",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -3186,8 +3846,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Memebook (ORVI)",
@@ -3209,17 +3869,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Synthra",
   "slug": "synthra",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/synthra/",
   "description": "Multichain DEX",
   "notes": "DEX on Arc and Robinhood Chain with daily points. Its $SYN airdrop was cancelled.",
   "tags": "DeFi, Points live, High risk",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -3230,18 +3890,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "BaiBai",
   "slug": "baibai",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/baibai/",
   "description": "DEX aggregator",
   "notes": "Exchange and aggregator on Base with points for trading. No token is announced.",
   "tags": "DeFi, Points live, Base",
-  "score": "0 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -3252,8 +3912,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Morfi Markets",
@@ -3275,12 +3935,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "JoinCare",
   "slug": "joincare",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/joincare/",
   "description": "DeSci incubator",
   "notes": "DeSci network with daily quests for a promised $JC airdrop. Pool size is unknown.",
@@ -3297,17 +3957,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Nous Research",
   "slug": "nous-research",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/nous-research/",
   "description": "Open-source AI lab",
   "notes": "AI lab behind Hermes Agent, with a Solana training network. No token announced.",
   "tags": "AI agents, Solana, No token",
-  "score": "0 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -3318,8 +3978,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Email, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "NUVA",
@@ -3341,7 +4001,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Abstract",
@@ -3363,7 +4023,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Cambria",
@@ -3385,7 +4045,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Sirius Protocol",
@@ -3407,7 +4067,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "QFEX",
@@ -3429,7 +4089,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Imperial",
@@ -3451,12 +4111,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "PowerX One",
   "slug": "powerx-one",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/powerx-one/",
   "description": "Creator wallet app",
   "notes": "Wallet app giving 500 PX1 for social tasks, beside a paid presale. PX1 isn&#x27;t live.",
@@ -3473,7 +4133,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Note Systems",
@@ -3495,17 +4155,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "TastyCo",
   "slug": "tastyco",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/tastyco/",
   "description": "Food brand tokens",
   "notes": "Planned exchange for tokenized food brands. Free quests earn points toward $TASTY.",
   "tags": "Airdrop confirmed, Free quests, RWA",
-  "score": "0 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -3516,18 +4176,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Acepyr",
   "slug": "acepyr",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/acepyr/",
   "description": "Prediction market testnet",
   "notes": "Prediction market in testnet. Points have no value; a mainnet token is undecided.",
   "tags": "Testnet, Free, Waitlist",
-  "score": "146 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -3538,18 +4198,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "vibe/vibe",
   "slug": "vibe-vibe",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/vibe-vibe/",
   "description": "Token launchpad",
   "notes": "Seedify team&#x27;s launchpad on Robinhood Chain testnet. X posts promise 5% of supply.",
   "tags": "Testnet, Free, Token planned",
-  "score": "272 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -3560,18 +4220,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "AlloX",
   "slug": "allox",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/allox/",
   "description": "AI portfolio builder",
   "notes": "AI token baskets from the former Dypius team. Points convert to ALLOX at launch.",
   "tags": "DeFi, Token confirmed, Points live",
-  "score": "0 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -3582,13 +4242,13 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Subfrost",
   "slug": "subfrost",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/subfrost/",
   "description": "Bitcoin DeFi",
   "notes": "Bitcoin DeFi on Alkanes. A FUEL farming season is promised but has no start date.",
@@ -3605,17 +4265,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "PERPTools",
   "slug": "perptools",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/perptools/",
   "description": "Perp DEX",
   "notes": "Perp DEX on Orderly, tied to DEXTools. Weekly points convert to PERP at launch.",
   "tags": "Perps, Points live, Token confirmed",
-  "score": "0 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -3626,18 +4286,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Arcus",
   "slug": "arcus",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/arcus/",
   "description": "Stock and perp DEX",
   "notes": "Stock tokens and perps from dYdX Labs and Robinhood. Season 1 points are live.",
   "tags": "DeFi, Perps, Points live",
-  "score": "306 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -3648,18 +4308,18 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post, Email",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Titan Exchange",
   "slug": "titan-exchange",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/titan-exchange/",
   "description": "Perp DEX",
   "notes": "Privacy perp DEX on Canton. Testnet points are live and no token is announced.",
   "tags": "Perps, Testnet, Free",
-  "score": "283 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -3670,13 +4330,13 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Breath of Estova",
   "slug": "breath-of-estova",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/breath-of-estova/",
   "description": "Pixel MMORPG",
   "notes": "Monad pixel MMORPG with no token. Free pre-registration pays in-game items.",
@@ -3693,7 +4353,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Ethena",
@@ -3715,7 +4375,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Extended",
@@ -3737,7 +4397,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "UP",
@@ -3759,12 +4419,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "3Jane",
   "slug": "3jane",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/3jane/",
   "description": "Credit money market",
   "notes": "Credit-backed USD3 on Ethereum. Deposits farm locked JANE tokens every week.",
@@ -3781,12 +4441,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Doma Protocol",
   "slug": "doma-protocol",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/doma-protocol/",
   "description": "Domain token chain",
   "notes": "Chain for trading tokenized web domains. Season 1 points come from trading fees.",
@@ -3803,7 +4463,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "The Pit",
@@ -3825,7 +4485,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Hashcats",
@@ -3847,7 +4507,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Polyester",
@@ -3869,12 +4529,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Variational",
   "slug": "variational",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/variational/",
   "description": "Perp DEX",
   "notes": "Zero-fee perps on Arbitrum. Weekly points feed a confirmed $VAR airdrop in Q4.",
@@ -3891,7 +4551,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Monetrix",
@@ -3913,12 +4573,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Cycles",
   "slug": "cycles",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/cycles/",
   "description": "Stablecoin payments app",
   "notes": "Private stablecoin payments app from a Cosmos co-founder. Points for using it.",
@@ -3935,17 +4595,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "XStable",
   "slug": "xstable",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/xstable/",
   "description": "Gold and FX trading",
   "notes": "Leveraged gold and FX trading on Solana. Points will feed a planned token airdrop.",
   "tags": "Perps, RWA, High risk",
-  "score": "99 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -3956,8 +4616,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: X post",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Perle",
@@ -3979,7 +4639,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Trueo",
@@ -4001,17 +4661,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Raycash",
   "slug": "raycash",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/raycash/",
   "description": "Private stablecoin app",
   "notes": "Private stablecoin account built on Zama. Waitlist tasks earn free points.",
   "tags": "Free, Waitlist, Stablecoin",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -4022,13 +4682,35 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post, Email",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Asentum",
+  "slug": "asentum",
+  "source": "99airdrops",
+  "source_url": "https://99airdrops.com/airdrops/asentum/",
+  "description": "Post-quantum Layer 1",
+  "notes": "Layer 1 testnet where XP pays the airdrop. ASE already trades; no rate or date.",
+  "tags": "Testnet, Free, Token live",
+  "score": "",
+  "status": "Early / speculative",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Arc",
   "slug": "arc",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/arc/",
   "description": "Stablecoin Layer 1",
   "notes": "Circle&#x27;s new Layer 1 with USDC gas. Community points are tracked on Arc House.",
@@ -4045,7 +4727,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Kryvora Network",
@@ -4067,17 +4749,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "RWAPerp",
   "slug": "rwaperp",
-  "source": "99airdrops+airdropstop+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/rwaperp/",
   "description": "RWA perp DEX",
   "notes": "Stock and commodity perps on X Layer, in closed beta. Join the waitlist to get in.",
   "tags": "Perps, RWA, Waitlist",
-  "score": "0 degrees",
+  "score": "",
   "status": "Early / speculative",
   "next_move": "",
   "recorded": "",
@@ -4088,13 +4770,13 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post, Email, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Rialo",
   "slug": "rialo",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/rialo/",
   "description": "Layer 1 testnet",
   "notes": "Pantera-backed Layer 1 for real-world finance. Devnet apps earn points for free.",
@@ -4111,7 +4793,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Orbinum",
@@ -4133,29 +4815,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "FLOP",
-  "slug": "flop",
-  "source": "99airdrops",
-  "source_url": "https://99airdrops.com/airdrops/flop/",
-  "description": "AI inference network",
-  "notes": "Planned AI inference chain. Draft plan airdrops the genesis supply to testers.",
-  "tags": "Testnet, AI compute, No VCs",
-  "score": "",
-  "status": "Medium potential",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "",
-  "risk": "",
-  "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Lighter",
@@ -4177,7 +4837,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "OmenX",
@@ -4199,17 +4859,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Dow Protocol",
   "slug": "dow-protocol",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/dow-protocol/",
   "description": "E-commerce RWA vaults",
   "notes": "Lends to online sellers via 90-day vaults. Dow XP quests are live, no token yet.",
   "tags": "RWA, Dow XP, Free quests",
-  "score": "0 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -4220,8 +4880,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Telegram, X post, Discord",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "N1",
@@ -4243,7 +4903,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Ondo Perps",
@@ -4265,17 +4925,17 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "RISEx",
   "slug": "risex",
-  "source": "99airdrops+airdropsio",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/risex/",
   "description": "Perp DEX",
   "notes": "Onchain perps on the RISE L2. Season 1 pays 200,000 points a week to Q2 2027.",
   "tags": "Perps, Invite only, Token planned",
-  "score": "301 degrees",
+  "score": "",
   "status": "Medium potential",
   "next_move": "",
   "recorded": "",
@@ -4286,8 +4946,8 @@
   "end_date": "",
   "prize": "",
   "risk": "",
-  "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "kyc": "",
+  "fetched": "2026-12-26"
  },
  {
   "name": "Liquid",
@@ -4309,7 +4969,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "SimpleChain",
@@ -4331,7 +4991,7 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Dexari",
@@ -4353,12 +5013,12 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Dreamcash",
   "slug": "dreamcash",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/dreamcash/",
   "description": "Trading app",
   "notes": "Tether-backed trading app on Hyperliquid. Season 1 XP splits a weekly pool.",
@@ -4375,16 +5035,16 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
  },
  {
   "name": "Bullpen",
   "slug": "bullpen",
-  "source": "99airdrops+airdropstop",
+  "source": "99airdrops",
   "source_url": "https://99airdrops.com/airdrops/bullpen/",
   "description": "Trading terminal",
   "notes": "Terminal for Hyperliquid perps, Solana and Polymarket. BULL points paid weekly.",
-  "tags": "Perps, Points, Predictions, 3 Nov XO Market Prediction market The profit contest paying 3,000 USDC and 30,000 Conviction",
+  "tags": "Perps, Points, Predictions, 1 Dec Zoi Network Mobile app points Mining moves to a daily quota at 00:00 UTC, about 2.64 m",
   "score": "",
   "status": "Medium potential",
   "next_move": "",
@@ -4397,7 +5057,260 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-12-26"
+ },
+ {
+  "name": "Mantle",
+  "slug": "mantle",
+  "source": "airdropvillage+airdropsio",
+  "source_url": "https://www.airdropvillage.io/airdrops",
+  "description": "",
+  "notes": "",
+  "tags": "",
+  "score": "190 degrees",
+  "status": "Ongoing",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "8 Dec 2026",
+  "prize": "4,000",
+  "risk": "",
+  "kyc": "Requires: X post, Email",
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
+ },
+ {
+  "name": "Tribe",
+  "slug": "tribe",
+  "source": "airdropvillage",
+  "source_url": "https://www.airdropvillage.io/airdrops",
+  "description": "",
+  "notes": "",
+  "tags": "",
+  "score": "",
+  "status": "",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "31 Dec 2026",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
+ },
+ {
+  "name": "HANDLE",
+  "slug": "handle",
+  "source": "airdropvillage",
+  "source_url": "https://www.airdropvillage.io/airdrops",
+  "description": "",
+  "notes": "",
+  "tags": "",
+  "score": "",
+  "status": "",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "31 Dec 2026",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
+ },
+ {
+  "name": "ZXOXO",
+  "slug": "zxoxo",
+  "source": "airdropvillage",
+  "source_url": "https://www.airdropvillage.io/airdrops",
+  "description": "",
+  "notes": "",
+  "tags": "",
+  "score": "",
+  "status": "",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "31 Dec 2026",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
+ },
+ {
+  "name": "Octos",
+  "slug": "octos",
+  "source": "airdropvillage",
+  "source_url": "https://www.airdropvillage.io/airdrops",
+  "description": "",
+  "notes": "",
+  "tags": "",
+  "score": "",
+  "status": "",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "31 Dec 2026",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
+ },
+ {
+  "name": "Feather Games",
+  "slug": "feather-games",
+  "source": "airdropvillage",
+  "source_url": "https://www.airdropvillage.io/airdrops",
+  "description": "",
+  "notes": "",
+  "tags": "",
+  "score": "",
+  "status": "",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "31 Dec 2026",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
+ },
+ {
+  "name": "FOOME",
+  "slug": "foome",
+  "source": "airdropvillage",
+  "source_url": "https://www.airdropvillage.io/airdrops",
+  "description": "",
+  "notes": "",
+  "tags": "",
+  "score": "",
+  "status": "",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "31 Dec 2026",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
+ },
+ {
+  "name": "Trader Chamber",
+  "slug": "trader-chamber",
+  "source": "airdropvillage",
+  "source_url": "https://www.airdropvillage.io/airdrops",
+  "description": "",
+  "notes": "",
+  "tags": "",
+  "score": "",
+  "status": "",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "31 Dec 2026",
+  "prize": "40,000",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
+ },
+ {
+  "name": "Grokie Fun",
+  "slug": "grokie-fun",
+  "source": "airdropvillage",
+  "source_url": "https://www.airdropvillage.io/airdrops",
+  "description": "",
+  "notes": "",
+  "tags": "",
+  "score": "",
+  "status": "",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "31 Dec 2026",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
+ },
+ {
+  "name": "Lia Labs",
+  "slug": "lia-labs",
+  "source": "airdropvillage",
+  "source_url": "https://www.airdropvillage.io/airdrops",
+  "description": "",
+  "notes": "",
+  "tags": "",
+  "score": "",
+  "status": "",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "31 Dec 2026",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
+ },
+ {
+  "name": "42 Space",
+  "slug": "42-space",
+  "source": "airdropvillage",
+  "source_url": "https://www.airdropvillage.io/airdrops",
+  "description": "",
+  "notes": "",
+  "tags": "",
+  "score": "",
+  "status": "",
+  "next_move": "",
+  "recorded": "",
+  "checked": "",
+  "cost": "",
+  "time_to_start": "",
+  "fees": "",
+  "end_date": "31 Dec 2026",
+  "prize": "",
+  "risk": "",
+  "kyc": "",
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Sectora",
@@ -4419,7 +5332,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Teller Protocol",
@@ -4441,7 +5355,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "ALIENX",
@@ -4463,7 +5378,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "CoinQuant",
@@ -4485,7 +5401,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Confidential Layer",
@@ -4507,7 +5424,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Human Passport",
@@ -4529,7 +5447,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "infiniFi",
@@ -4551,7 +5470,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Joule Finance",
@@ -4573,7 +5493,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Juice",
@@ -4595,7 +5516,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "KOR Protocol",
@@ -4617,7 +5539,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Liquidium",
@@ -4639,7 +5562,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Metis",
@@ -4661,7 +5585,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Myriad Markets",
@@ -4683,7 +5608,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Nexira",
@@ -4705,7 +5631,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Perpl",
@@ -4727,7 +5654,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Probable",
@@ -4749,7 +5677,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Rabbithole",
@@ -4771,7 +5700,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Superfluid",
@@ -4793,7 +5723,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "ZENi",
@@ -4815,7 +5746,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "ZKcandy",
@@ -4837,7 +5769,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "AFX",
@@ -4859,7 +5792,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Asymmetry Finance",
@@ -4881,29 +5815,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "BitRobot",
-  "slug": "bitrobot",
-  "source": "airdropstop+airdropsio",
-  "source_url": "https://www.airdropstop.com/airdrops/bitrobot",
-  "description": "",
-  "notes": "",
-  "tags": "ai, potential",
-  "score": "0 degrees",
-  "status": "Live",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "",
-  "risk": "",
-  "kyc": "Requires: Email, Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Brownian",
@@ -4925,7 +5838,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Browser Cash",
@@ -4947,7 +5861,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Cables Finance",
@@ -4969,7 +5884,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Canton Network",
@@ -4991,7 +5907,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Citrea",
@@ -5013,7 +5930,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Die Last",
@@ -5035,7 +5953,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Doppler Finance",
@@ -5057,7 +5976,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Drake",
@@ -5079,7 +5999,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email, Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "edgeX",
@@ -5101,7 +6022,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "FareUp",
@@ -5123,7 +6045,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "FATTY",
@@ -5145,7 +6068,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Flipper",
@@ -5167,7 +6091,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Fluence",
@@ -5189,7 +6114,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Garth",
@@ -5211,7 +6137,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Gyroscope",
@@ -5233,7 +6160,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "HaHa Wallet",
@@ -5255,7 +6183,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Kinetic",
@@ -5277,29 +6206,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "Liquity",
-  "slug": "liquity",
-  "source": "airdropstop",
-  "source_url": "https://www.airdropstop.com/airdrops/liquity",
-  "description": "ethereum",
-  "notes": "",
-  "tags": "defi",
-  "score": "",
-  "status": "Live",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "",
-  "risk": "",
-  "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Lithos",
@@ -5321,7 +6229,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "LoopedHYPE",
@@ -5343,7 +6252,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Loopscale",
@@ -5365,7 +6275,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Miracle",
@@ -5387,7 +6298,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Neutral Trade",
@@ -5409,7 +6321,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Noon",
@@ -5431,7 +6344,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "OctoSwap",
@@ -5453,7 +6367,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Onchain.cc",
@@ -5475,7 +6390,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "OneFootball Club",
@@ -5497,7 +6413,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "OpenZK",
@@ -5519,7 +6436,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Origami Tech",
@@ -5541,7 +6459,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Perle Labs",
@@ -5563,7 +6482,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Ponder",
@@ -5585,7 +6505,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "predict.fun",
@@ -5607,7 +6528,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "PriveX",
@@ -5629,7 +6551,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Rally",
@@ -5651,7 +6574,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Rootstock Collective",
@@ -5673,7 +6597,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Snowball Money",
@@ -5695,7 +6620,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "TINA",
@@ -5717,7 +6643,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Velvet.Capital",
@@ -5739,7 +6666,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Vibe Trading",
@@ -5761,7 +6689,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Wallet V",
@@ -5783,7 +6712,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Xian",
@@ -5805,7 +6735,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "YeNo",
@@ -5827,7 +6758,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Youmio",
@@ -5849,7 +6781,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Acki Nacki",
@@ -5871,7 +6804,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Affine",
@@ -5893,7 +6827,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "AGDEX",
@@ -5915,7 +6850,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Astra Nova",
@@ -5937,7 +6873,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Bitcoin Quantum",
@@ -5959,7 +6896,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Black Mirror",
@@ -5981,7 +6919,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Bless Network",
@@ -6003,7 +6942,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "ChainOpera AI",
@@ -6025,7 +6965,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Curvance",
@@ -6047,7 +6988,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "CyberKongz",
@@ -6069,7 +7011,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "daGama",
@@ -6091,7 +7034,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "DeBank",
@@ -6113,29 +7057,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "Delpho",
-  "slug": "delpho",
-  "source": "airdropstop",
-  "source_url": "https://www.airdropstop.com/airdrops/delpho",
-  "description": "",
-  "notes": "",
-  "tags": "trading, nft, potential",
-  "score": "",
-  "status": "Live",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "",
-  "risk": "",
-  "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "DIN",
@@ -6157,7 +7080,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Ethos Network",
@@ -6179,7 +7103,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Fight.ID",
@@ -6201,7 +7126,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "GAIB AI",
@@ -6223,7 +7149,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Glacier Network",
@@ -6245,7 +7172,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "GoodDollar",
@@ -6267,7 +7195,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Hoppr",
@@ -6289,7 +7218,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Infinity Warlords",
@@ -6311,7 +7241,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Janus Protocol",
@@ -6333,7 +7264,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Jumper Exchange",
@@ -6355,7 +7287,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Katana",
@@ -6377,7 +7310,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Kinza Finance",
@@ -6399,7 +7333,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "LitVMSwap",
@@ -6421,7 +7356,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Luxxcoin",
@@ -6443,7 +7379,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Magma",
@@ -6465,7 +7402,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Marginly",
@@ -6487,7 +7425,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "MegaETH",
@@ -6509,7 +7448,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Midas Markets",
@@ -6531,7 +7471,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Nebulai",
@@ -6553,7 +7494,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "NuLink",
@@ -6575,7 +7517,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Ostium",
@@ -6597,7 +7540,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Ouinex Exchange",
@@ -6619,7 +7563,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Paradex",
@@ -6641,7 +7586,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Play AI",
@@ -6663,7 +7609,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "PrismaX",
@@ -6685,7 +7632,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Puffpaw",
@@ -6707,7 +7655,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Rabby Wallet",
@@ -6729,7 +7678,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Rainbow",
@@ -6751,7 +7701,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Revert",
@@ -6773,7 +7724,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Roach Racing Club",
@@ -6795,7 +7747,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Rubicon",
@@ -6817,7 +7770,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Runwago",
@@ -6839,7 +7793,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Savior of Health",
@@ -6861,7 +7816,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Sogni AI",
@@ -6883,7 +7839,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "SuperBoring",
@@ -6905,7 +7862,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Swapper Finance",
@@ -6927,7 +7885,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "SwarmBase",
@@ -6949,7 +7908,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Sweep Finance",
@@ -6971,7 +7931,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: KYC, X post, Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Tari",
@@ -6993,7 +7954,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Tria",
@@ -7015,7 +7977,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Trojan",
@@ -7037,7 +8000,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "W.AI",
@@ -7059,7 +8023,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Watt2Trade",
@@ -7081,7 +8046,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "WELL3",
@@ -7103,7 +8069,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "World Liberty",
@@ -7125,7 +8092,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Yield Basis",
@@ -7147,7 +8115,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "YO",
@@ -7169,7 +8138,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Zyfai",
@@ -7191,7 +8161,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Action Model",
@@ -7213,7 +8184,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "AIW3",
@@ -7235,7 +8207,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, X post",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "American Fortress",
@@ -7257,7 +8230,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Ankr",
@@ -7279,7 +8253,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "ARC Terminal",
@@ -7301,7 +8276,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "ARO Network",
@@ -7323,7 +8299,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Atoma",
@@ -7345,7 +8322,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Beldex",
@@ -7367,7 +8345,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, X post, Discord, YouTube",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Canborsa",
@@ -7389,7 +8368,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Carbon",
@@ -7411,7 +8391,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "CZR Exchange",
@@ -7433,7 +8414,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "DataHive",
@@ -7455,29 +8437,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
- },
- {
-  "name": "dFusion AI",
-  "slug": "dfusion-ai",
-  "source": "airdropstop",
-  "source_url": "https://www.airdropstop.com/airdrops/dfusion-ai",
-  "description": "",
-  "notes": "",
-  "tags": "ai, testnet",
-  "score": "",
-  "status": "Live",
-  "next_move": "",
-  "recorded": "",
-  "checked": "",
-  "cost": "",
-  "time_to_start": "",
-  "fees": "",
-  "end_date": "",
-  "prize": "",
-  "risk": "",
-  "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "DGrid AI",
@@ -7499,7 +8460,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "dTelecom",
@@ -7521,7 +8483,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Dustswap",
@@ -7543,7 +8506,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "eCash",
@@ -7565,7 +8529,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Fair Shares",
@@ -7587,7 +8552,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Fast Protocol",
@@ -7609,7 +8575,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "FungoLabs",
@@ -7631,7 +8598,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "GTE",
@@ -7653,7 +8621,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "heyAura",
@@ -7675,7 +8644,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Hyperlynx",
@@ -7697,7 +8667,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "KieDex",
@@ -7719,7 +8690,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Knidos",
@@ -7741,7 +8713,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Konnex",
@@ -7763,7 +8736,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "LETSTOP",
@@ -7785,7 +8759,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Lighter Robinhood",
@@ -7807,7 +8782,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Memebook",
@@ -7829,7 +8805,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Mezo",
@@ -7851,7 +8828,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "MinionLab",
@@ -7873,7 +8851,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Moonbirds",
@@ -7895,7 +8874,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Motoswap",
@@ -7917,7 +8897,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "MovitOn",
@@ -7939,7 +8920,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "NUVA Finance",
@@ -7961,7 +8943,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Offline Protocol",
@@ -7983,7 +8966,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Phone",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Omega",
@@ -8005,7 +8989,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Quip Network",
@@ -8027,7 +9012,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Rhuna",
@@ -8049,7 +9035,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Senpi AI",
@@ -8071,7 +9058,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "SoSoValue",
@@ -8093,7 +9081,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "STRATO",
@@ -8115,7 +9104,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Tori Finance",
@@ -8137,7 +9127,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "TradeFox",
@@ -8159,7 +9150,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "USD.ai",
@@ -8181,7 +9173,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Valantis Labs",
@@ -8203,7 +9196,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Warden Protocol",
@@ -8225,7 +9219,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "WheelX",
@@ -8247,7 +9242,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, X post, Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "X1 EcoChain",
@@ -8269,7 +9265,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "xDFi",
@@ -8291,7 +9288,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "3DOS",
@@ -8313,7 +9311,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "AITV",
@@ -8335,7 +9334,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Ambios Network",
@@ -8357,7 +9357,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Arena of Faith",
@@ -8379,7 +9380,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Axiom Exchange",
@@ -8401,7 +9403,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Bigcoin",
@@ -8423,7 +9426,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Bombie",
@@ -8445,7 +9449,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Boop",
@@ -8467,7 +9472,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Captain Tsubasa",
@@ -8489,7 +9495,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Concrete",
@@ -8511,7 +9518,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Cysic",
@@ -8533,7 +9541,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "DATS Project",
@@ -8555,7 +9564,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Defi App",
@@ -8577,7 +9587,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Dropee",
@@ -8599,7 +9610,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Ethermax",
@@ -8621,7 +9633,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Etherscan",
@@ -8643,7 +9656,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "EVEDEX",
@@ -8665,7 +9679,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "FIFA Collect",
@@ -8687,7 +9702,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Gaia",
@@ -8709,7 +9725,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "GolfN",
@@ -8731,7 +9748,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Harmonix Finance",
@@ -8753,7 +9771,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "HeatRush",
@@ -8775,7 +9794,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Illuvium",
@@ -8797,7 +9817,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Incentiv",
@@ -8819,7 +9840,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Infinity Ground",
@@ -8841,7 +9863,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "InterLink Labs",
@@ -8863,7 +9886,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "June AI",
@@ -8885,7 +9909,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Kaisar Network",
@@ -8907,7 +9932,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "KRAIN",
@@ -8929,7 +9955,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Mirra AI",
@@ -8951,7 +9978,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Moca Network",
@@ -8973,7 +10001,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Nansen AI",
@@ -8995,7 +10024,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Nesa AI",
@@ -9017,7 +10047,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Nosana",
@@ -9039,7 +10070,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Nudge",
@@ -9061,7 +10093,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "ONE Fight Arena",
@@ -9083,7 +10116,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Photon",
@@ -9105,7 +10139,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Pi Network",
@@ -9127,7 +10162,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Ping Network",
@@ -9149,7 +10185,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Plushie AI",
@@ -9171,7 +10208,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Re",
@@ -9193,7 +10231,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Sallar",
@@ -9215,7 +10254,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Singularity",
@@ -9237,7 +10277,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Sixpence",
@@ -9259,7 +10300,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "SkyTrade",
@@ -9281,7 +10323,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Soul Labs",
@@ -9303,7 +10346,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Space Nation",
@@ -9325,7 +10369,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Spark Finance",
@@ -9347,7 +10392,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Spekter Agency",
@@ -9369,7 +10415,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Startale",
@@ -9391,7 +10438,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Technotainment",
@@ -9413,7 +10461,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Teneo Protocol",
@@ -9435,7 +10484,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "UpRock",
@@ -9457,7 +10507,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Virtuals Protocol",
@@ -9479,7 +10530,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "x365 AI",
@@ -9501,7 +10553,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Decimated Game",
@@ -9523,7 +10576,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Leap",
@@ -9545,7 +10599,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post, Email, Phone",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Mars Rally Championship",
@@ -9567,7 +10622,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "0xAstra",
@@ -9589,7 +10645,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Anichess",
@@ -9611,7 +10668,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Aztec",
@@ -9633,7 +10691,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Brevis",
@@ -9655,7 +10714,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Calamity",
@@ -9677,7 +10737,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Cambrian Network",
@@ -9699,7 +10760,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Camp Network",
@@ -9721,7 +10783,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Caster",
@@ -9743,7 +10806,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Chaos Labs",
@@ -9765,7 +10829,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Credible",
@@ -9787,7 +10852,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "EVAA Protocol",
@@ -9809,7 +10875,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Firewall",
@@ -9831,7 +10898,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Fraction AI",
@@ -9853,7 +10921,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "GammaSwap",
@@ -9875,7 +10944,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "GIWA",
@@ -9897,7 +10967,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "GTR",
@@ -9919,7 +10990,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Haust Network",
@@ -9941,7 +11013,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "HyperFlash",
@@ -9963,7 +11036,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Interstate",
@@ -9985,7 +11059,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "IOPn",
@@ -10007,7 +11082,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Ithaca Protocol",
@@ -10029,7 +11105,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "LazyOtter",
@@ -10051,7 +11128,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Linera",
@@ -10073,7 +11151,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Lora Finance",
@@ -10095,7 +11174,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Lowlife Forms",
@@ -10117,7 +11197,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Miden",
@@ -10139,7 +11220,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Morfi",
@@ -10161,7 +11243,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Nexchain",
@@ -10183,7 +11266,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Otomato",
@@ -10205,7 +11289,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Phyt.fun",
@@ -10227,7 +11312,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Picasso Markets",
@@ -10249,7 +11335,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Planemo Trading",
@@ -10271,7 +11358,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Portrait",
@@ -10293,7 +11381,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Pulsar Money",
@@ -10315,7 +11404,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "QMS Network",
@@ -10337,7 +11427,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post, Email, Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Raiku",
@@ -10359,7 +11450,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "RAX Finance",
@@ -10381,7 +11473,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Reaper Actual",
@@ -10403,7 +11496,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Reddio",
@@ -10425,7 +11519,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Robinhood",
@@ -10447,7 +11542,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Rome",
@@ -10469,7 +11565,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Seismic",
@@ -10491,7 +11588,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "SHIFT",
@@ -10513,7 +11611,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Soneium",
@@ -10535,7 +11634,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Sovra",
@@ -10557,7 +11657,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Sphinx Protocol",
@@ -10579,7 +11680,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Stormrae",
@@ -10601,7 +11703,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Talus Network",
@@ -10623,7 +11726,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "The RWAX",
@@ -10645,7 +11749,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Titan Network",
@@ -10667,7 +11772,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Umi Network",
@@ -10689,7 +11795,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Unichain",
@@ -10711,7 +11818,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Verasity",
@@ -10733,7 +11841,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "375ai",
@@ -10755,7 +11864,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Base",
@@ -10777,7 +11887,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Block Street",
@@ -10799,7 +11910,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Checkpoint",
@@ -10821,7 +11933,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Elysium",
@@ -10843,7 +11956,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Flop Network",
@@ -10865,7 +11979,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Karrier One",
@@ -10887,7 +12002,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Nava AI",
@@ -10909,7 +12025,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Project 0",
@@ -10931,7 +12048,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Retium",
@@ -10953,7 +12071,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, X post, Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "SOMO",
@@ -10975,7 +12094,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "SnakeLite x SonicX",
@@ -10997,7 +12117,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Nakamoto Games",
@@ -11019,7 +12140,8 @@
   "prize": "",
   "risk": "",
   "kyc": "",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "nova-markets-logo",
@@ -11041,7 +12163,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Null",
@@ -11063,7 +12186,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Alloco",
@@ -11085,7 +12209,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "OWNIT",
@@ -11107,7 +12232,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email, Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "ZetaChain",
@@ -11129,7 +12255,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "IPX Exchange",
@@ -11151,7 +12278,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, Email, Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "June",
@@ -11173,7 +12301,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Pond",
@@ -11195,7 +12324,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, Email, Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "SolMoon",
@@ -11217,7 +12347,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Refrax",
@@ -11239,7 +12370,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "p2p.gifts",
@@ -11261,7 +12393,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, X post",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "MindGames",
@@ -11283,7 +12416,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post, Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "CZR",
@@ -11305,7 +12439,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: KYC",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "PowerX OneWallet",
@@ -11327,7 +12462,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, X post, Phone",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "REP",
@@ -11349,7 +12485,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, X post, Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Reels",
@@ -11371,7 +12508,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Entropy",
@@ -11393,7 +12531,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "CONSO",
@@ -11415,7 +12554,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "DualMint",
@@ -11437,7 +12577,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Flop Labs",
@@ -11459,7 +12600,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post, Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Fortune Foes",
@@ -11481,7 +12623,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post, Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Sight",
@@ -11503,7 +12646,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Elyon Chain",
@@ -11525,7 +12669,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post, Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Pascal",
@@ -11547,7 +12692,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post, Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Atoma-logo",
@@ -11569,7 +12715,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Backyard Finance",
@@ -11591,7 +12738,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "MoonPay",
@@ -11613,7 +12761,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post, Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Enigma",
@@ -11635,7 +12784,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Hey",
@@ -11657,7 +12807,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Stakr Finance",
@@ -11679,7 +12830,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, X post",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "SolPump",
@@ -11701,7 +12853,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "cambria-logo",
@@ -11723,7 +12876,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post, Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "DBK Chain",
@@ -11745,7 +12899,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "orbinum-logo",
@@ -11767,7 +12922,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, X post, Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "GMGN",
@@ -11789,7 +12945,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Privacy Pools",
@@ -11811,7 +12968,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Legend",
@@ -11833,7 +12991,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post, Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Ducat",
@@ -11855,7 +13014,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Tradoor0-logo",
@@ -11877,7 +13037,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "3jane-logo",
@@ -11899,7 +13060,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "hoodtracker-logo",
@@ -11921,7 +13083,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: X post",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Hudi",
@@ -11943,7 +13106,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, X post, Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "ADI Predictstreet",
@@ -11965,7 +13129,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, X post, Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Osero",
@@ -11987,7 +13152,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Telegram, X post",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Rialto",
@@ -12009,7 +13175,8 @@
   "prize": "",
   "risk": "",
   "kyc": "no account flags",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "TurboFlow",
@@ -12031,7 +13198,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "AFX-logo",
@@ -12053,7 +13221,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Discord",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "Scout",
@@ -12075,7 +13244,8 @@
   "prize": "",
   "risk": "",
   "kyc": "Requires: Email",
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-23",
+  "stale_since": "2026-11-23"
  },
  {
   "name": "AV 50$ Giveaway",
